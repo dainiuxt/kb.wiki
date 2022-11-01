@@ -1,5 +1,5 @@
-Six things I do every time I start a Django project
-===================================================
+# Six things I do every time I start a Django project
+
 
 Published on June 20, 2022
 
