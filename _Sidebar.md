@@ -2,4 +2,4 @@
 
 ## Articles
 
-[[./Articles/DjangoProject]]
+[Django Project](/Articles/DjangoProject)
